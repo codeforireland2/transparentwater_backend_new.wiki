@@ -10,5 +10,6 @@ The following instructions are for Linux and OS X command line. If you are on Wi
 4. Move into the cloned repository and
 5. > npm run preparedocker
 6. > npm run startdocker
+7. You will see some funky messages until things stabilize because of server and database startup [race conditions](https://en.wikipedia.org/wiki/Race_condition). This is normal. Services should be available within thirty seconds.
 
 If everything worked out fine, you should see the API and MongoDB servers running after you run _docker ps_ on the command line. The API server should be accessible in port 8080. You can also connect to the docker container shell by running _docker exec -it mycontainername bash_ . You can stop the server with CTRL+C or with _npm run stopdocker_ .
